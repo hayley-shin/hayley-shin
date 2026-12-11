@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Information%20Systems-455A64?style=flat-square" />
   <img src="https://img.shields.io/badge/Digital%20Innovation-536878?style=flat-square" />
   <img src="https://img.shields.io/badge/Digital%20Markets-607D8B?style=flat-square" />
-  <img src="https://img.shields.io/badge/Healthcare-546E7A?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI-546E7A?style=flat-square" />
 </p>
 
 ---
